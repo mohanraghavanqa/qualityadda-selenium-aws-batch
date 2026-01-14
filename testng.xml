@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="QualityAdda Automation Suite" verbose="1" parallel="false">
+    
+    <listeners>
+        <listener class-name="com.qualityadda.automation.listeners.TestListener"/>
+        <listener class-name="com.qualityadda.automation.listeners.ExtentReportListener"/>
+    </listeners>
+    
+    <!-- Test Suite for UI Automation + AWS Batch -->
+    <test name="QualityAdda UI and Batch Job Test">
+        <classes>
+           <!-- <class name="com.qualityadda.automation.tests.QualityAddaUITest"/>-->
+            <class name="com.qualityadda.automation.tests.AWSBatchJobTest"/>
+        </classes>
+    </test>
+    
+    <!-- Full End-to-End Test -->
+   <!-- <test name="End-to-End Automation Test">
+        <classes>
+            <class name="com.qualityadda.automation.tests.EndToEndAutomationTest"/>
+        </classes>
+    </test>-->
+    
+</suite>

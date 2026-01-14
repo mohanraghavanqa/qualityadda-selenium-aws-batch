@@ -1,0 +1,70 @@
+# Git ignore file for QualityAdda Selenium + AWS Batch Automation
+
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+# IDE - IntelliJ
+.idea/
+*.iml
+*.iws
+
+# IDE - Eclipse
+.project
+.classpath
+.settings/
+
+# IDE - VS Code
+.vscode/
+
+# IDE - NetBeans
+nbproject/
+nb-configuration.xml
+
+# Logs
+logs/
+*.log
+
+# Screenshots
+screenshots/
+
+# Reports
+reports/
+
+# Test output
+test-output/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# AWS credentials (never commit these!)
+.aws/
+aws-credentials.properties
+
+# Environment files
+.env
+*.env
+
+# Temp files
+*.tmp
+*.temp
+*.swp
+*~
